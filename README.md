@@ -14,6 +14,7 @@ Doing daily LeetCode problems.
 | [0283-move-zeroes](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/0334-increasing-triplet-subsequence) |
+| [0735-asteroid-collision](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/0735-asteroid-collision) |
 | [0835-image-overlap](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/0973-k-closest-points-to-origin) |
@@ -343,6 +344,7 @@ Doing daily LeetCode problems.
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/0735-asteroid-collision) |
 | [2390-removing-stars-from-a-string](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Segment Tree
@@ -357,6 +359,7 @@ Doing daily LeetCode problems.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/0020-valid-parentheses) |
+| [0735-asteroid-collision](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/0735-asteroid-collision) |
 | [1021-remove-outermost-parentheses](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
