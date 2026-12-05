@@ -170,6 +170,7 @@ Doing daily LeetCode problems.
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3498-reverse-degree-of-a-string](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -347,6 +348,7 @@ Doing daily LeetCode problems.
 | [0735-asteroid-collision](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/0735-asteroid-collision) |
 | [2390-removing-stars-from-a-string](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Segment Tree
 |  |
 | ------- |
@@ -366,6 +368,7 @@ Doing daily LeetCode problems.
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/priyanshsingh2369-prog/daily-problems-leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
